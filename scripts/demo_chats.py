@@ -16,7 +16,8 @@ from vera.groq_client import GroqSelector
 from vera.store import Store
 
 ROOT = Path(__file__).resolve().parents[1]; NOW = "2026-04-26T10:30:00Z"
-CHATS = [("merchant-chat", "trg_010", ["Yes"]), ("customer-chat", "trg_003", ["1"]), ("stop-chat", "trg_013", ["Stop messaging me"])]
+CHATS = [("merchant-chat", "trg_010", ["Yes"]), ("customer-chat", "trg_003", ["1"]), ("stop-chat", "trg_013", ["Stop messaging me"]),
+         ("plan-chat", "trg_004", ["Ok do it"]), ("autoreply-chat", "trg_021", ["Thank you for contacting us! Our team will respond shortly.", "Thank you for contacting us! Our team will respond shortly."])]
 STYLE = """*{box-sizing:border-box}body{margin:0;background:#efeae2;font:15px/1.45 'Segoe UI',sans-serif;color:#111b21}
 header{background:#075e54;color:#fff;padding:14px 18px;font-weight:600}header small{display:block;font-weight:400;opacity:.85}
 main{padding:16px;display:flex;flex-direction:column;gap:10px}.b{max-width:86%;padding:9px 12px;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere}
@@ -40,7 +41,8 @@ def main():
         for turn, text in enumerate(replies, 2):
             rows.append(("you", text)); r = post("/v1/reply", {"conversation_id": a["conversation_id"], "merchant_id": a["merchant_id"], "customer_id": a["customer_id"], "from_role": "customer" if who else "merchant", "message": text, "received_at": NOW, "turn_number": turn})
             if r.get("body"): rows.append(("bot", r["body"]))
-            if r["action"] == "end": rows.append(("n", "Bot ended the chat"))
+            if r["action"] == "wait": rows.append(("n", "Bot waits"))
+            if r["action"] == "end": rows.append(("n", "Bot ended the chat")); break
         title, sub = (shop, f"to {who} (customer)") if who else ("Vera", f"to the owner of {shop}")
         body = "".join(f'<div class="{"n" if k == "n" else "b "+k}">{escape(t)}</div>' for k, t in rows)
         (out/f"{name}.html").write_text(f'<!doctype html><meta charset="utf-8"><title>{escape(title)}</title><style>{STYLE}</style><header>{escape(title)}<small>{escape(sub)}</small></header><main>{body}</main>', encoding="utf-8")
