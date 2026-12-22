@@ -95,7 +95,8 @@ For a new kind of event, it uses a general message built from the facts it recei
 | "Not interested" or "stop" | Ends the chat without another message |
 | An automatic reply | Ends the chat instead of talking to a machine |
 | "Make it shorter", after seeing the draft | Shortens the draft |
-| A question | Answers only from the facts it has |
+| A question | Answers from the shop's latest facts, or says it does not know |
+| A health question from a customer | Sends them to the doctor, pharmacist or trainer |
 | "Later" | Waits |
 
 It writes in English or a Hindi-English mix, depending on the languages listed for the shop or customer.
@@ -128,6 +129,7 @@ It writes in English or a Hindi-English mix, depending on the languages listed f
 | `vera/engine.py` | Chooses who gets a message |
 | `vera/messages.py` | Writes the messages |
 | `vera/conversation.py` | Handles replies |
+| `vera/answers.py` | Answers questions from the shop's data |
 | `tests/` | Automatic tests |
 | `scripts/` | Tools for testing and scoring |
 | `reports/` | Test scores |
@@ -151,7 +153,7 @@ The first runs the tests, the second checks every web address on your computer, 
 <details>
 <summary><b>Known limits</b></summary>
 
-- Some answers to open questions are basic. The bot may repeat a fact it already gave.
+- It answers common questions about the shop's numbers, offers, reviews, customers and plan. For anything else, it says it does not know.
 - Full messages are in English or a Hindi-English mix. Other Indian languages get only a short phrase.
 - A restart clears the bot's memory, and free hosting can restart.
 - There is no login, because the challenge does not use one. Do not send it real customer data.

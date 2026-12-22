@@ -6,6 +6,7 @@ import re
 import time
 import uuid
 
+from .facts import clean
 from .planner import plan_message, obj, customer_allowed
 from .groq_client import GroqSelector
 from .store import Store, recipient
@@ -148,21 +149,25 @@ class Engine:
                 snap=self.db.snapshot(); t=snap.get(("trigger",state["trigger_id"]),(0,{}))[1]; m=snap.get(("merchant",state.get("merchant_id")),(0,{}))[1]; c=snap.get(("customer",state.get("customer_id")),(0,None))[1]
                 if not t or not m or not customer_allowed(t,m,c):
                     state["status"]="ended"  # consent may be revoked mid-conversation
-            self._refresh_next_step(state)
-            result,optout=reply_to(state,message); state["last_turn"]=max(turn,state.get("last_turn",-1))
+            contexts=self._current_contexts(state); self._refresh_next_step(state,contexts)
+            result,optout=reply_to(state,message,contexts); state["last_turn"]=max(turn,state.get("last_turn",-1))
             if optout and state.get("merchant_id"): self.db.opt_out(recipient(state["merchant_id"],state.get("customer_id")))
             elif result.get("action")=="wait" and state.get("merchant_id"):
                 self.db.pause(recipient(state["merchant_id"],state.get("customer_id")),received.timestamp()+result.get("wait_seconds",1800))
             self.db.save_reply_state(state,turn,result)
             return 200,result
 
-    def _refresh_next_step(self,state):
-        """If contexts changed since the first message, act on the current facts rather than the old draft."""
-        if state.get("status")!="active" or not state.get("trigger_id"): return
+    def _current_contexts(self,state):
+        """Latest (category, merchant, trigger, customer) for this chat, or None if any needed one is missing."""
         get=lambda scope,key:self.db.get_context(scope,key) if key else None
-        t=get("trigger",state["trigger_id"]); m=get("merchant",state.get("merchant_id")); c=get("customer",state.get("customer_id"))
+        t=get("trigger",state.get("trigger_id")); m=get("merchant",state.get("merchant_id")); c=get("customer",state.get("customer_id"))
         cat=get("category",m.get("category_slug")) if m else None
-        if not (t and m and cat): return
+        return (clean(cat),clean(m),clean(t),clean(c) if c else None) if t and m and cat and (c or not state.get("customer_id")) else None
+
+    def _refresh_next_step(self,state,contexts):
+        """If contexts changed since the first message, act on the current facts rather than the old draft."""
+        if state.get("status")!="active" or not contexts: return
+        cat,m,t,c=contexts
         try: plan=plan_message(cat,m,t,c)
         except (TypeError,AttributeError,ValueError,KeyError): return
         if plan.drafts: state["next_step"]=plan.next_step
