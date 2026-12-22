@@ -1,0 +1,198 @@
+{
+  "note": "subset round, not a final score",
+  "summary": {
+    "scored": 10,
+    "percent": 74.4,
+    "dimensions": {
+      "specificity": 6.4,
+      "category_fit": 8.2,
+      "merchant_fit": 8.1,
+      "decision_quality": 7.2,
+      "engagement_compulsion": 7.3
+    },
+    "new_requests": 10,
+    "cached": 0
+  },
+  "records": [
+    {
+      "trigger_id": "trg_004_perf_dip_bharat",
+      "total": 38,
+      "body": "Dr. Bharat, calls to Bharat Dental Care are down 50% this week against your usual 12. Your profile data shows views down 22% too, so fewer people are finding you in the first place. Your listing converts 1.8% of views into clicks vs the 3% benchmark for dentists. Your Google profile in Andheri West is still unverified, so step 1 is verifying it, before any ad or discount. Do step 1 today and next week's numbers will show whether it worked. 3-step recovery plan ready hai. Dekhne ke liye bas YES reply kijiye.",
+      "specificity": 8,
+      "category_fit": 9,
+      "merchant_fit": 6,
+      "decision_quality": 7,
+      "engagement_compulsion": 8,
+      "reasons": [
+        "Provides concrete percentages and benchmarks that align with the trigger data, but lacks source citations.",
+        "Uses clinical peer tone, includes Dr. prefix and benchmark stats appropriate for a dentist.",
+        "Correctly names the merchant and owner and uses local language, but introduces a 22% view drop not present in the provided data.",
+        "Directly addresses the perf_dip trigger with relevant metrics and a clear next step.",
+        "Low‑friction binary CTA with loss‑aversion phrasing encourages a quick reply."
+      ],
+      "hint": "Tie every statistic to the exact payload to avoid invented figures."
+    },
+    {
+      "trigger_id": "trg_006_festival_diwali",
+      "total": 34,
+      "body": "Hi Lakshmi, Diwali is on 31 Oct, 188 days away. That window matters for salons: primary wedding/festival season — bridal package bookings 4x baseline. No promo needed today — one decision now saves the rush later: which service Studio11 Family Salon will lead with. Haircut @ ₹99 is my pick, since it's already live. Your reviews keep praising your stylist skill (“Priya is the best for balayage”). 3-date Diwali calendar ready hai. Dekhne ke liye bas YES reply kijiye.",
+      "specificity": 5,
+      "category_fit": 8,
+      "merchant_fit": 8,
+      "decision_quality": 7,
+      "engagement_compulsion": 6,
+      "reasons": [
+        "Provides dates and offer prices, but the claim of \"bridal package bookings 4x baseline\" is unverified and fabricated.",
+        "Warm, practical tone with Hindi phrasing matches salon voice and avoids taboo language.",
+        "Correctly uses owner name, salon name, and references existing ₹99 haircut offer and known stylist praise.",
+        "Links Diwali timing to festival season demand, but the suggested action is vague and lacks concrete benefit quantification.",
+        "Binary yes/no CTA creates low friction, but lacks strong loss aversion or social proof to drive reply."
+      ],
+      "hint": "Anchor your recommendation with a verifiable metric from the provided performance data."
+    },
+    {
+      "trigger_id": "trg_007_bridal_followup_kavya",
+      "total": 41,
+      "body": "Hi Kavya, Lakshmi from Studio11 Family Salon, Kapra here. 196 days to go until your wedding on 8 Nov, and we loved having you in for your bridal trial on 22 Mar. Next on your timeline is the 30-day skin prep program; planning it early means you get the dates you want before the wedding-season rush. Shall we keep a Saturday slot for a quick planning chat? Reply YES — no payment needed to plan.",
+      "specificity": 8,
+      "category_fit": 9,
+      "merchant_fit": 9,
+      "decision_quality": 8,
+      "engagement_compulsion": 7,
+      "reasons": [
+        "Provides concrete dates, days count, and trial date, but lacks numeric offers or citations.",
+        "Warm, practical tone matches salon voice and avoids taboo language.",
+        "Correctly uses merchant name, owner, locality, and specific trial info.",
+        "Directly ties to the wedding package trigger and uses the provided payload data.",
+        "Clear binary CTA with low friction and mild urgency about slot availability."
+      ],
+      "hint": "Add a brief benefit or social proof to boost curiosity."
+    },
+    {
+      "trigger_id": "trg_008_curious_ask_studio11",
+      "total": 32,
+      "body": "Hi Lakshmi, quick question: what are clients in Kapra asking you for most this week? My guess is balayage: those searches are up 45% this year, and a review says “Priya is the best for balayage”. Sahi hai, ya Studio11 Family Salon mein kuch aur chal raha hai? Bas naam reply kar dijiye; main usse Google post aur ready price reply bana doongi.",
+      "specificity": 3,
+      "category_fit": 8,
+      "merchant_fit": 8,
+      "decision_quality": 6,
+      "engagement_compulsion": 7,
+      "reasons": [
+        "The 45% increase claim is not provided in the context and appears fabricated, reducing verifiable detail.",
+        "Warm, practical tone with Hindi phrasing matches salon voice and avoids taboos.",
+        "Correctly uses Lakshmi, Studio11, Kapra, and mixes English/Hindi as per language preferences.",
+        "The message aligns with the curious ask trigger but offers no concrete data beyond the fabricated claim.",
+        "Clear open‑ended CTA invites a quick reply with low effort, leveraging curiosity."
+      ],
+      "hint": "Anchor claims to real metrics from the provided performance data."
+    },
+    {
+      "trigger_id": "trg_009_winback_glamour",
+      "total": 42,
+      "body": "Hi Anjali, in the 38 days since your plan ended, performance at Glamour Lounge Spa & Salon has dropped 30% and 24 more clients went quiet. Your records show 180 lapsed clients in all. They already know you in Aundh, so they're far easier to bring back than strangers. Good timing too: Wedding season opener — first lean April-May window before main Oct-Dec rush (Wedding industry intel). Every quiet week makes them harder to win back. Opted-in clients ke liye 2-line comeback message ready hai, aapke OK ke bina kuch live nahi hoga. Dekhne ke liye bas YES reply kijiye.",
+      "specificity": 8,
+      "category_fit": 9,
+      "merchant_fit": 9,
+      "decision_quality": 8,
+      "engagement_compulsion": 8,
+      "reasons": [
+        "Uses exact numbers from trigger payload (38 days, 30% dip, 24 clients, 180 lapsed) and adds contextual timing, but lacks source citation.",
+        "Warm, practical tone with Hindi mix fits salon voice and avoids taboo language.",
+        "Correctly addresses Anjali, mentions Glamour Lounge Spa & Salon and Aundh, and reflects real performance data.",
+        "Clear binary CTA (YES reply) with low friction, but could benefit from a stronger incentive.",
+        "Loss aversion (quiet clients harder to win back) and curiosity about the ready message drive reply, though incentive is modest."
+      ],
+      "hint": "Add a tiny reward or deadline to boost urgency."
+    },
+    {
+      "trigger_id": "trg_011_review_theme_late_delivery",
+      "total": 40,
+      "body": "Hi Suresh, 4 reviews in the last 30 days mention late delivery, and it's rising. One says “took 50 mins for a 15 min ride”. The good news: other reviews praise your pizza quality, so the product isn't the problem, the handoff is. It's still a small share of your deliveries, so fixing it now stops it from becoming what SK Pizza Junction is known for in Sant Nagar. New customers read these before they order, so reply today. Review reply aur ek chhota fix check ready hai, aapke OK ke bina kuch live nahi hoga. Dekhne ke liye bas YES reply kijiye.",
+      "specificity": 8,
+      "category_fit": 8,
+      "merchant_fit": 9,
+      "decision_quality": 7,
+      "engagement_compulsion": 8,
+      "reasons": [
+        "Provides concrete numbers (4 reviews, 30 days, 50 mins vs 15 min) and cites the exact quote, but lacks source citation.",
+        "Warm, practical tone matches restaurant voice; avoids taboo claims.",
+        "Uses owner name, restaurant name, locality, and Hindi phrase, aligning with language preference.",
+        "Directly ties to the delivery_late trigger and urgency, but could highlight the trial ending sooner.",
+        "Clear binary yes/no CTA, low friction, and loss aversion (“stops it from becoming what SK Pizza Junction is known for”)."
+      ],
+      "hint": "Tie the trial ending soon into the CTA for extra urgency."
+    },
+    {
+      "trigger_id": "trg_014_seasonal_acquisition_dip_powerhouse",
+      "total": 34,
+      "body": "Hi Karthik, views are down 30% this week, but don't panic-spend: this is the normal seasonal lull, not a problem with PowerHouse Fitness. Pause acquisition spend in May; double down Sept-Oct (magicpin gym data, Apr 2026). The real money is retention: your records show 245 members and 10% monthly churn, so about 24 people leave every month. Keep even 1 in 4 of them and that's 6 members a month you don't have to win back. 4-week attendance challenge for your members ready hai. Dekhne ke liye bas YES reply kijiye.",
+      "specificity": 4,
+      "category_fit": 8,
+      "merchant_fit": 8,
+      "decision_quality": 7,
+      "engagement_compulsion": 7,
+      "reasons": [
+        "Uses verifiable numbers from the context, but fabricates a source (\"magicpin gym data, Apr 2026\") which reduces credibility.",
+        "Energetic, disciplined tone with motivational language and a Hindi phrase fits a gym audience well.",
+        "Correctly addresses Karthik and PowerHouse Fitness, references actual performance metrics, and respects language preferences.",
+        "Directly ties advice to the seasonal dip trigger and offers concrete actions, though the spend recommendation could be clearer.",
+        "Clear binary CTA invites an easy reply and leverages curiosity with a challenge, encouraging interaction."
+      ],
+      "hint": "Anchor suggestions in proven data points to avoid fabricated references."
+    },
+    {
+      "trigger_id": "trg_018_supply_atorvastatin_recall",
+      "total": 32,
+      "body": "Hi Ramesh, urgent stock check for Apollo Health Plus Pharmacy: atorvastatin recall, batches AT2024-1102 and AT2024-1108 by MfrZ. Two batches (numbers in alert) flagged for sub-potency. Customers should be informed; replacement available via distributor return chain. No safety risk for patients beyond suboptimal LDL control. Your records show 240 chronic-Rx customers in Malviya Nagar, so check repeat-refill packs first, before the next one leaves the counter. Source: CDSCO alert Apr 2026. I've drafted the shelf-check steps and a customer replacement note. Reply YES to see it.",
+      "specificity": 4,
+      "category_fit": 8,
+      "merchant_fit": 6,
+      "decision_quality": 7,
+      "engagement_compulsion": 7,
+      "reasons": [
+        "Provides concrete batch numbers and source, but fabricates the 240 customer count which isn’t in the context.",
+        "Uses a trustworthy, precise tone appropriate for a pharmacy and avoids taboo language.",
+        "References merchant name, owner, and locality correctly, but includes invented data (240 customers) not supplied.",
+        "Clear, relevant alert tied to the recall trigger, but the fabricated detail lowers overall quality.",
+        "Binary YES/NO CTA is low‑friction and creates urgency, though no extra loss‑aversion or social proof."
+      ],
+      "hint": "Stick strictly to provided data; avoid inventing numbers."
+    },
+    {
+      "trigger_id": "unseen_05_recall_vivek",
+      "total": 40,
+      "body": "Hi Vivek, Smile Craft Dental, Jayanagar here. Your 6-month scaling is due on 20 Apr; we last saw you on 20 Oct. Keeping your Saturday morning preference in mind, this slot is open: Sat 2 May, 10:30am. Booking now keeps your check-ups on schedule. Shall we hold it for you? Reply YES, or send a time that suits you better.",
+      "specificity": 8,
+      "category_fit": 7,
+      "merchant_fit": 9,
+      "decision_quality": 8,
+      "engagement_compulsion": 8,
+      "reasons": [
+        "Provides exact dates, last service date, due date, and a specific available slot, all verifiable from the trigger payload.",
+        "Uses a professional yet friendly tone appropriate for a dentist, avoiding taboo language and fitting the peer_clinical voice.",
+        "Correctly references Smile Craft Dental, Jayanagar, and the customer's name, matching language preference and no fabricated data.",
+        "Leverages the recall_due trigger accurately and offers a concrete next step, aligning with the urgency level.",
+        "Clear binary CTA (YES) with low friction and an alternative option, creating curiosity and easy reply."
+      ],
+      "hint": "Add a subtle benefit statement to boost urgency without violating taboos."
+    },
+    {
+      "trigger_id": "unseen_06_heatwave",
+      "total": 39,
+      "body": "Hi Imran, heatwave alert for Hyderabad: 43°C on 28 Apr. Fewer people will step out at lunch, so push delivery in Tolichowki before noon. Chicken Biryani Combo @ ₹249 is live, so it can carry the message for Biryani Darbar. 2-line post for it ready hai, aapke OK ke bina kuch live nahi hoga. Dekhne ke liye bas YES reply kijiye.",
+      "specificity": 8,
+      "category_fit": 8,
+      "merchant_fit": 9,
+      "decision_quality": 7,
+      "engagement_compulsion": 7,
+      "reasons": [
+        "Provides concrete data (43 °C, 28 Apr, ₹249 price) and references the actual offer, but lacks source citation.",
+        "Warm, practical tone matches restaurant voice; avoids taboo claims and uses appropriate language.",
+        "Correctly uses owner name, locality, and current offer; respects language mix without fabricating data.",
+        "Links heatwave trigger to delivery push, but could better explain why lunch traffic drops.",
+        "Clear binary CTA with low friction; adds mild urgency but lacks stronger loss‑aversion or social proof."
+      ],
+      "hint": "Tie the heatwave to a specific benefit (e.g., cooling meals) to boost curiosity."
+    }
+  ]
+}

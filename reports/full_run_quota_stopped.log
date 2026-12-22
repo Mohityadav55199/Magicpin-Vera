@@ -1,0 +1,288 @@
+Local Groq-scored evaluation started. No key is printed. Free-tier throttling may take several minutes.
+[PASS] Groq model-list API reachable and authenticated.
+[PASS] Groq judge completion succeeded: openai/gpt-oss-120b
+LOCAL HISTORICAL REPLAY ONLY — scorer is unchanged; clock set to April 26 2026.
+
+[95m[1m======================================================================[0m
+[95m[1m                     LLM JUDGE — FULL_EVALUATION                      [0m
+[95m[1m======================================================================[0m
+
+[94m[INFO][0m Bot: http://127.0.0.1:58407
+[94m[INFO][0m LLM: Groq (openai/gpt-oss-120b)
+[94m[INFO][0m Loaded: 5 categories, 10 merchants, 25 triggers
+
+[96m[1m--- WARMUP ---[0m
+
+[92m[PASS][0m healthz (6ms)
+[92m[PASS][0m metadata — Team: Mohit Yadav, Model: deterministic-local
+
+[96m[1m--- CONTEXT PUSH ---[0m
+
+  [PASS] category/dentists
+  [PASS] category/gyms
+  [PASS] category/pharmacies
+  [PASS] category/restaurants
+  [PASS] category/salons
+  [PASS] merchant/001
+  [PASS] merchant/002
+  [PASS] merchant/003
+  [PASS] merchant/004
+  [PASS] merchant/005
+
+[96m[1m--- FULL EVALUATION ---[0m
+
+[92m[PASS][0m All contexts pushed
+
+[96m[1m--- SCORING COMPOSITIONS ---[0m
+
+[94m[INFO][0m Batch 1: 3 actions (35ms)
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Dr. Meera, compliance deadline 15 Dec: DCI revised..."
+  Specificity            [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Category Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Merchant Fit           [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Decision Quality       [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Engagement             [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+
+  [1mTOTAL: 42/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Dr. Bharat, calls to Bharat Dental Care are down 5..."
+  Specificity            [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Category Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Engagement             [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+
+  [1mTOTAL: 42/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Namaste Priya, Dr. Meera's Dental Clinic, Lajpat N..."
+  Specificity            [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Category Fit           [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Engagement             [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+
+  [1mTOTAL: 41/50[0m
+[94m[INFO][0m Batch 2: 4 actions (49ms)
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Suresh, tonight could be quiet in your dining r..."
+  Specificity            [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Category Fit           [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+  Engagement             [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+
+  [1mTOTAL: 40/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Kavya, Lakshmi from Studio11 Family Salon, Kapr..."
+  Specificity            [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Category Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Engagement             [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+
+  [1mTOTAL: 41/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Anjali, in the 38 days since your plan ended, p..."
+  Specificity            [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Category Fit           [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Engagement             [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+
+  [1mTOTAL: 40/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Lakshmi, Diwali is on 31 Oct, 188 days away. Th..."
+  Specificity            [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+  Category Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+  Engagement             [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+
+  [1mTOTAL: 39/50[0m
+[94m[INFO][0m Batch 3: 4 actions (33ms)
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Suresh, here's a starter plan for your corporat..."
+  Specificity            [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Category Fit           [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Engagement             [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+
+  [1mTOTAL: 42/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Suresh, 4 reviews in the last 30 days mention l..."
+  Specificity            [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Category Fit           [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+  Engagement             [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+
+  [1mTOTAL: 39/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Rashmi, Karthik from PowerHouse Fitness, HSR La..."
+  Specificity            [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Category Fit           [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Engagement             [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+
+  [1mTOTAL: 40/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Karthik, views are down 30% this week, but don'..."
+  Specificity            [[93m████████████[2m░░░░░░░░[0m] [93m 6/10[0m
+  Category Fit           [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Merchant Fit           [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+  Decision Quality       [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+  Engagement             [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+
+  [1mTOTAL: 36/50[0m
+[94m[INFO][0m Batch 4: 4 actions (53ms)
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Ramesh, urgent for Apollo Health Plus Pharmacy,..."
+  Specificity            [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Category Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Engagement             [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+
+  [1mTOTAL: 42/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Padma, here's a starter plan for your kids yoga..."
+  Specificity            [[93m██████████[2m░░░░░░░░░░[0m] [93m 5/10[0m
+  Category Fit           [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+  Engagement             [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+
+  [1mTOTAL: 37/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Namaste Sharma ji, Apollo Health Plus Pharmacy, Ma..."
+  Specificity            [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Category Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Merchant Fit           [[92m████████████████████[2m[0m] [92m10/10[0m
+  Decision Quality       [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Engagement             [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+
+  [1mTOTAL: 45/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Sumitra, Padma from Zen Yoga Studio, Mylapore h..."
+  Specificity            [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Category Fit           [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Engagement             [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+
+  [1mTOTAL: 40/50[0m
+[94m[INFO][0m Batch 5: 4 actions (43ms)
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Vikas, Sunrise Medicos in Gomti Nagar still sho..."
+  Specificity            [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Category Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Engagement             [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+
+  [1mTOTAL: 42/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Dr. Meera, Smile Studio opened 1.3 km away on 8 Ap..."
+  Specificity            [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Category Fit           [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+  Engagement             [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+
+  [1mTOTAL: 39/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Anjali, it's been 38 days since we last spoke (..."
+  Specificity            [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Category Fit           [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Merchant Fit           [[93m████████████[2m░░░░░░░░[0m] [93m 6/10[0m
+  Decision Quality       [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+  Engagement             [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+
+  [1mTOTAL: 37/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Padma, calls to Zen Yoga Studio are up 15% this..."
+  Specificity            [[93m████████████[2m░░░░░░░░[0m] [93m 6/10[0m
+  Category Fit           [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Engagement             [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+
+  [1mTOTAL: 39/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Dr. Bharat, your Pro plan has 12 days left and ren..."
+  Specificity            [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Category Fit           [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Engagement             [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+
+  [1mTOTAL: 40/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Dr. Meera, JIDA Oct 2026, p.14 has one worth your ..."
+  Specificity            [[93m████████[2m░░░░░░░░░░░░[0m] [93m 4/10[0m
+  Category Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Merchant Fit           [[93m████████████[2m░░░░░░░░[0m] [93m 6/10[0m
+  Decision Quality       [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Engagement             [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+
+  [1mTOTAL: 34/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Ramesh, summer demand has shifted for pharmacie..."
+  Specificity            [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Category Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Merchant Fit           [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Decision Quality       [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+  Engagement             [[92m██████████████[2m░░░░░░[0m] [92m 7/10[0m
+
+  [1mTOTAL: 39/50[0m
+[35m[LLM][0m Analyzing message...
+
+[96mMessage:[0m "Hi Lakshmi, Studio11 Family Salon got 62 calls fro..."
+  Specificity            [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Category Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Merchant Fit           [[92m██████████████████[2m░░[0m] [92m 9/10[0m
+  Decision Quality       [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+  Engagement             [[92m████████████████[2m░░░░[0m] [92m 8/10[0m
+
+  [1mTOTAL: 43/50[0m
+[35m[LLM][0m Analyzing message...
+[93m[WARN][0m LLM error: Groq HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `ORG_REDACTED` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing
+
+[96mMessage:[0m "Hi Suresh, Mylari South Indian Cafe is 5 away from..."
+  Specificity            [[92m████████████████████[2m[0m] [92m10/10[0m
+  Category Fit           [[93m██████████[2m░░░░░░░░░░[0m] [93m 5/10[0m
+  Merchant Fit           [[93m██████████[2m░░░░░░░░░░[0m] [93m 5/10[0m
+  Decision Quality       [[93m██████████[2m░░░░░░░░░░[0m] [93m 5/10[0m
+  Engagement             [[93m██████████[2m░░░░░░░░░░[0m] [93m 5/10[0m
+
+  [1mTOTAL: 30/50[0m
+[ERROR] Judge API failed or returned an invalid scoring response. Aborting to avoid misleading fallback scores.
+Groq judge requests: 20/30; failed requests: 1; heuristic fallback scores: 1; scored messages: 24; cached scores reused: 3
+WARNING: Scores contain or may contain heuristic fallbacks; do not report them as verified LLM scores.
+Report: C:\Projects\magicpin-ai-challenge\reports\judge_scores.json
+Local simulator target 85%: NOT VERIFIED / BELOW TARGET

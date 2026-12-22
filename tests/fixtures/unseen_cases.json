@@ -1,0 +1,426 @@
+{
+ "merchants": {
+  "u_m1": {
+   "merchant_id": "u_m1",
+   "category_slug": "restaurants",
+   "identity": {
+    "name": "Biryani Darbar",
+    "owner_first_name": "Imran",
+    "city": "Hyderabad",
+    "locality": "Tolichowki",
+    "languages": [
+     "en",
+     "hi"
+    ],
+    "verified": true
+   },
+   "subscription": {
+    "status": "active",
+    "plan": "Pro",
+    "days_remaining": 120
+   },
+   "performance": {
+    "window_days": 30,
+    "views": 6100,
+    "calls": 71,
+    "ctr": 0.031,
+    "delta_7d": {
+     "views_pct": 0.09,
+     "calls_pct": 0.04
+    }
+   },
+   "offers": [
+    {
+     "id": "o0",
+     "title": "Chicken Biryani Combo @ ₹249",
+     "status": "active"
+    }
+   ],
+   "conversation_history": [],
+   "customer_aggregate": {
+    "delivery_orders_30d": 640
+   },
+   "signals": [
+    "high_volume"
+   ],
+   "review_themes": [
+    {
+     "theme": "biryani_quality",
+     "sentiment": "pos",
+     "occurrences_30d": 19
+    }
+   ]
+  },
+  "u_m2": {
+   "merchant_id": "u_m2",
+   "category_slug": "pharmacies",
+   "identity": {
+    "name": "Wellness Point Chemist",
+    "owner_first_name": "Farah",
+    "city": "Mumbai",
+    "locality": "Bandra West",
+    "languages": [
+     "en",
+     "hi",
+     "mr"
+    ],
+    "verified": true
+   },
+   "subscription": {
+    "status": "active",
+    "plan": "Pro",
+    "days_remaining": 120
+   },
+   "performance": {
+    "window_days": 30,
+    "views": 1620,
+    "calls": 25,
+    "ctr": 0.036,
+    "delta_7d": {
+     "views_pct": 0.01,
+     "calls_pct": -0.03
+    }
+   },
+   "offers": [
+    {
+     "id": "o0",
+     "title": "Free BP Check on Saturdays",
+     "status": "active"
+    }
+   ],
+   "conversation_history": [],
+   "customer_aggregate": {
+    "chronic_rx_count": 130
+   },
+   "signals": [
+    "compliance_aware"
+   ],
+   "review_themes": []
+  },
+  "u_m3": {
+   "merchant_id": "u_m3",
+   "category_slug": "salons",
+   "identity": {
+    "name": "Mirror Mirror Salon",
+    "owner_first_name": "Neha",
+    "city": "Delhi",
+    "locality": "Rajouri Garden",
+    "languages": [
+     "en",
+     "hi"
+    ],
+    "verified": true
+   },
+   "subscription": {
+    "status": "active",
+    "plan": "Pro",
+    "days_remaining": 120
+   },
+   "performance": {
+    "window_days": 30,
+    "views": 3050,
+    "calls": 19,
+    "ctr": 0.027,
+    "delta_7d": {
+     "views_pct": 0.11,
+     "calls_pct": -0.32
+    }
+   },
+   "offers": [
+    {
+     "id": "o0",
+     "title": "Keratin Treatment @ ₹2,499",
+     "status": "active"
+    }
+   ],
+   "conversation_history": [],
+   "customer_aggregate": {
+    "total_unique_ytd": 610
+   },
+   "signals": [
+    "ctr_below_peer_median"
+   ],
+   "review_themes": [
+    {
+     "theme": "phone_unanswered",
+     "sentiment": "neg",
+     "occurrences_30d": 4
+    }
+   ]
+  },
+  "u_m4": {
+   "merchant_id": "u_m4",
+   "category_slug": "gyms",
+   "identity": {
+    "name": "IronWorks Gym",
+    "owner_first_name": "Dev",
+    "city": "Pune",
+    "locality": "Kothrud",
+    "languages": [
+     "en",
+     "hi"
+    ],
+    "verified": true
+   },
+   "subscription": {
+    "status": "active",
+    "plan": "Pro",
+    "days_remaining": 120
+   },
+   "performance": {
+    "window_days": 30,
+    "views": 1340,
+    "calls": 20,
+    "ctr": 0.047,
+    "delta_7d": {
+     "views_pct": 0.03,
+     "calls_pct": 0.02
+    }
+   },
+   "offers": [
+    {
+     "id": "o0",
+     "title": "7-Day Pass @ ₹299",
+     "status": "active"
+    }
+   ],
+   "conversation_history": [],
+   "customer_aggregate": {
+    "total_active_members": 310,
+    "monthly_churn_pct": 0.07
+   },
+   "signals": [
+    "stable_growth"
+   ],
+   "review_themes": [
+    {
+     "theme": "trainer_attention",
+     "sentiment": "pos",
+     "occurrences_30d": 11
+    }
+   ]
+  },
+  "u_m5": {
+   "merchant_id": "u_m5",
+   "category_slug": "dentists",
+   "identity": {
+    "name": "Smile Craft Dental",
+    "owner_first_name": "Anita",
+    "city": "Bangalore",
+    "locality": "Jayanagar",
+    "languages": [
+     "en"
+    ],
+    "verified": true
+   },
+   "subscription": {
+    "status": "active",
+    "plan": "Pro",
+    "days_remaining": 120
+   },
+   "performance": {
+    "window_days": 30,
+    "views": 2050,
+    "calls": 21,
+    "ctr": 0.034,
+    "delta_7d": {
+     "views_pct": 0.05,
+     "calls_pct": 0.03
+    }
+   },
+   "offers": [
+    {
+     "id": "o0",
+     "title": "Pediatric Dental Checkup @ ₹199",
+     "status": "active"
+    }
+   ],
+   "conversation_history": [],
+   "customer_aggregate": {
+    "total_unique_ytd": 470
+   },
+   "signals": [
+    "stable_growth"
+   ],
+   "review_themes": []
+  }
+ },
+ "customers": {
+  "u_c1": {
+   "customer_id": "u_c1",
+   "merchant_id": "u_m5",
+   "identity": {
+    "name": "Vivek",
+    "language_pref": "english"
+   },
+   "relationship": {
+    "first_visit": "2025-08-02",
+    "last_visit": "2025-10-20",
+    "visits_total": 3,
+    "services_received": [
+     "scaling"
+    ]
+   },
+   "state": "lapsed_soft",
+   "preferences": {
+    "preferred_slots": "saturday_morning",
+    "reminder_opt_in": true
+   },
+   "consent": {
+    "opted_in_at": "2025-08-02",
+    "scope": [
+     "recall_reminders"
+    ]
+   }
+  }
+ },
+ "triggers": {
+  "unseen_01_ipl_weeknight": {
+   "id": "unseen_01_ipl_weeknight",
+   "scope": "merchant",
+   "kind": "ipl_match_today",
+   "source": "external",
+   "merchant_id": "u_m1",
+   "customer_id": null,
+   "payload": {
+    "match": "SRH vs CSK",
+    "venue": "Rajiv Gandhi Stadium",
+    "city": "Hyderabad",
+    "match_time_iso": "2026-04-29T19:30:00+05:30",
+    "is_weeknight": true
+   },
+   "urgency": 3,
+   "suppression_key": "unseen:unseen_01_ipl_weeknight",
+   "expires_at": "2026-06-30T00:00:00Z"
+  },
+  "unseen_02_h1_audit": {
+   "id": "unseen_02_h1_audit",
+   "scope": "merchant",
+   "kind": "regulation_change",
+   "source": "external",
+   "merchant_id": "u_m2",
+   "customer_id": null,
+   "payload": {
+    "top_item_id": "d_2026W17_schedule_h1_compliance"
+   },
+   "urgency": 4,
+   "suppression_key": "unseen:unseen_02_h1_audit",
+   "expires_at": "2026-06-30T00:00:00Z"
+  },
+  "unseen_03_calls_dip": {
+   "id": "unseen_03_calls_dip",
+   "scope": "merchant",
+   "kind": "perf_dip",
+   "source": "internal",
+   "merchant_id": "u_m3",
+   "customer_id": null,
+   "payload": {
+    "metric": "calls",
+    "delta_pct": -0.32,
+    "window": "7d",
+    "vs_baseline": 28
+   },
+   "urgency": 4,
+   "suppression_key": "unseen:unseen_03_calls_dip",
+   "expires_at": "2026-06-30T00:00:00Z"
+  },
+  "unseen_04_gym_research": {
+   "id": "unseen_04_gym_research",
+   "scope": "merchant",
+   "kind": "research_digest",
+   "source": "external",
+   "merchant_id": "u_m4",
+   "customer_id": null,
+   "payload": {
+    "top_item_id": "new_hiit_sleep"
+   },
+   "urgency": 2,
+   "suppression_key": "unseen:unseen_04_gym_research",
+   "expires_at": "2026-06-30T00:00:00Z"
+  },
+  "unseen_05_recall_vivek": {
+   "id": "unseen_05_recall_vivek",
+   "scope": "customer",
+   "kind": "recall_due",
+   "source": "internal",
+   "merchant_id": "u_m5",
+   "customer_id": "u_c1",
+   "payload": {
+    "service_due": "6_month_scaling",
+    "last_service_date": "2025-10-20",
+    "due_date": "2026-04-20",
+    "available_slots": [
+     {
+      "iso": "2026-05-02T10:30:00+05:30",
+      "label": "Sat 2 May, 10:30am"
+     }
+    ]
+   },
+   "urgency": 3,
+   "suppression_key": "unseen:unseen_05_recall_vivek",
+   "expires_at": "2026-06-30T00:00:00Z"
+  },
+  "unseen_06_heatwave": {
+   "id": "unseen_06_heatwave",
+   "scope": "merchant",
+   "kind": "weather_heatwave",
+   "source": "external",
+   "merchant_id": "u_m1",
+   "customer_id": null,
+   "payload": {
+    "city": "Hyderabad",
+    "temp_c": 43,
+    "date": "2026-04-28"
+   },
+   "urgency": 3,
+   "suppression_key": "unseen:unseen_06_heatwave",
+   "expires_at": "2026-06-30T00:00:00Z"
+  },
+  "unseen_07_competitor_gym": {
+   "id": "unseen_07_competitor_gym",
+   "scope": "merchant",
+   "kind": "competitor_opened",
+   "source": "external",
+   "merchant_id": "u_m4",
+   "customer_id": null,
+   "payload": {
+    "competitor_name": "FitNation",
+    "distance_km": 0.8,
+    "their_offer": "First Month @ ₹999",
+    "opened_date": "2026-04-15"
+   },
+   "urgency": 2,
+   "suppression_key": "unseen:unseen_07_competitor_gym",
+   "expires_at": "2026-06-30T00:00:00Z"
+  },
+  "unseen_08_trend_pharmacy": {
+   "id": "unseen_08_trend_pharmacy",
+   "scope": "merchant",
+   "kind": "category_trend_movement",
+   "source": "external",
+   "merchant_id": "u_m2",
+   "customer_id": null,
+   "payload": {
+    "query": "medicine home delivery",
+    "delta_yoy": 0.42,
+    "city": "Mumbai"
+   },
+   "urgency": 2,
+   "suppression_key": "unseen:unseen_08_trend_pharmacy",
+   "expires_at": "2026-06-30T00:00:00Z"
+  }
+ },
+ "digest": {
+  "gyms": [
+   {
+    "id": "new_hiit_sleep",
+    "kind": "research",
+    "title": "Evening HIIT did not harm sleep in regular exercisers",
+    "source": "Indian J Sports Med, May 2026",
+    "trial_n": 420,
+    "summary": "Trial of 420 working adults found no change in sleep duration when HIIT ended at least 90 minutes before bed.",
+    "actionable": "Schedule the last HIIT batch to finish 90 minutes before typical bedtime"
+   }
+  ]
+ }
+}

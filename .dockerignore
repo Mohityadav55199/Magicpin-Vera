@@ -1,0 +1,16 @@
+.git
+.env
+.env.*
+.venv
+__pycache__
+.pytest_cache
+tests
+dataset
+submission.jsonl
+judge_simulator.py
+docs
+scripts
+reports
+*.zip
+*.sqlite*
+*.db

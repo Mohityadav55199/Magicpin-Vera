@@ -1,0 +1,112 @@
+
+trg_001_research_digest_dentists
+  Dr. Meera, JIDA Oct 2026, p.14 has one worth your 2 minutes: 3-month fluoride varnish recall outperforms 6-month for high-risk adult caries (n=2,100). Multi-center Indian trial shows 38% lower caries recurrence with 3-month vs 6-month recall in adults with active decay history. No effect in low-risk patients. Your patient records show 124 high-risk adults at Dr. Meera's Dental Clinic, so this one is directly about your recall calendar. Practical move: reassess recall interval for adults flagged high-risk in your charting. I've drafted a one-page recall checklist plus a WhatsApp note for those patients — want to see it? Reply YES.
+[35m[LLM][0m Analyzing message...
+  42/50  specific=9 category=9 merchant=8 decision=8 engageme=8
+   - Provides concrete study data (n=2,100, 38% reduction) and exact patient count (124 high‑risk adults), plus a clear CTA.
+   - Uses clinical peer tone, addresses Dr. Meera, cites research, no prohibited language.
+   - References Dr. Meera's clinic and patient cohort accurately, but locality isn’t leveraged and the 124 count isn’t verified in the payload.
+   - Directly ties the research item to the merchant’s recall schedule, matching the trigger payload.
+   - Offers a ready-made checklist and a low‑friction yes/no reply, creating curiosity and utility.
+   - hint: Tie the local area or recent performance metrics into the CTA for extra relevance.
+
+trg_005_renewal_due_bharat
+  Dr. Bharat, your Pro plan has 12 days left and renewal is ₹4,999. Before you pay, the honest picture: Bharat Dental Care got 4 calls from 980 views in 30 days, with calls down 50% this week. Two things are holding it back and both are free: verify your Google profile and put up one live offer (you have none). 12 days is enough to do both and see the effect before you decide. Renewal se pehle ka one-page fix plan ready hai — bhej doon? Reply YES.
+[35m[LLM][0m Analyzing message...
+  42/50  specific=9 category=8 merchant=9 decision=8 engageme=8
+   - Provides verifiable numbers (views, calls, 50% drop, 12 days, ₹4,999) directly from the context.
+   - Uses clinical peer tone and 'Dr.' prefix appropriate for dentists.
+   - References Bharat Dental Care, Dr. Bharat, and exact performance metrics correctly.
+   - Ties message to renewal trigger, urgency, and concrete actions needed.
+   - Offers a free fix, low‑friction yes/no CTA, and hints at loss if not acted on.
+   - hint: Add a brief social proof snippet to boost urgency.
+
+trg_010_ipl_match_delhi
+  Hi Suresh, DC vs MI starts 7:30pm today at Arun Jaitley Stadium. Saturday IPL matches shift orders to home-watch parties; restaurant covers down 12% vs Saturday average. Weeknight matches drive +18% covers (magicpin order data, Apr 2026). So my advice for SK Pizza Junction: skip the dine-in promo tonight and push delivery across Sant Nagar before the first ball. Keep Buy 1 Pizza Get 1 Free (Tue-Thu) for its own days; no need to give margin away tonight. It only works if it's up before 7:30pm. Aaj ka match-night post ready hai — bhej doon? Reply YES.
+[35m[LLM][0m Analyzing message...
+  40/50  specific=8 category=8 merchant=9 decision=8 engageme=7
+   - Provides concrete match time, percentage changes, and cites magicpin data, but percentages are not directly sourced to the merchant's own stats.
+   - Warm, practical tone with Hindi phrase fits restaurant voice; avoids taboos.
+   - Correctly uses merchant name, owner, locality, and active offer without fabricating data.
+   - Directly ties advice to today’s IPL match and uses trigger payload, making the recommendation timely and relevant.
+   - Clear binary CTA and loss‑aversion framing encourage reply, though could heighten urgency.
+   - hint: Tie the % uplift/down numbers to the merchant's own recent data for stronger credibility.
+
+trg_012_milestone_mylari
+  Hi Suresh, Mylari South Indian Cafe is 5 away from 150 Google reviews (you're at 145). The average for similar restaurants is 142, so you'd be clearly ahead in Indiranagar. Easiest ask: guests who already praise your thali quality — catch them while the meal is fresh. One good weekend can close the gap. I've drafted a 1-line review request for this week's guests — want to see it? Reply YES.
+[35m[LLM][0m Analyzing message...
+  40/50  specific=8 category=8 merchant=8 decision=9 engageme=7
+   - Provides concrete numbers (145 reviews, target 150, average 142) and references the trigger metric, but lacks source citation.
+   - Warm, practical tone matches restaurant voice; avoids taboo claims and uses friendly language.
+   - Correctly uses merchant name, owner, and locality; references thali offer indirectly, no fabricated data.
+   - Directly ties to the milestone trigger, explains relevance, and offers a timely action.
+   - Clear binary CTA encourages reply, but could heighten urgency or social proof for stronger compulsion.
+   - hint: Add a quick social proof hook to boost reply urgency.
+
+trg_013_corporate_thali_planning
+  Hi Suresh, here's a starter plan for your corporate bulk thali package, ready to edit. Weekday Lunch Thali for offices around Indiranagar: 10+ plates at ₹142 (5% off your ₹149), 25+ at ₹134 (10% off), 50+ at ₹127 (15% off). Orders by 5pm the day before, one delivery slot at lunch. These tiers are my suggestion; adjust them to your margin. Offices in Indiranagar fix next week's lunches early, so send it before the weekend. I've drafted the 3-line WhatsApp for office admins — want to see it? Reply YES.
+[35m[LLM][0m Analyzing message...
+  43/50  specific=9 category=9 merchant=9 decision=8 engageme=8
+   - Provides concrete numbers, prices, discount percentages, order deadline, and delivery details, all verifiable.
+   - Warm, practical tone matches restaurant voice and includes operational details relevant to a cafe.
+   - Uses owner name Suresh, locality Indiranagar, and references the existing ₹149 thali offer accurately.
+   - Offers a clear, actionable plan with tiered pricing and a specific next step, though could include more ROI context.
+   - Binary yes/no CTA, deadline pressure, and curiosity about the drafted message drive reply.
+   - hint: Add a quick ROI snapshot to boost urgency.
+
+trg_016_kids_yoga_program_drafting
+  Hi Padma, here's a starter plan for your kids yoga summer camp, ready to edit. Building on the outline from our last chat: 4-week program, 3 classes/week, age 7-12, ₹2,499. Keep week 1 for basics and end week 4 with a small show for families. Lead with your instructor quality, which your reviews already praise and parents check first. Families in Mylapore fill summer batches early, so post it this week; First Month @ ₹499 gives them an easy first step. I've drafted the Google post and a WhatsApp note for parents — want to see it? Reply YES.
+[35m[LLM][0m Analyzing message...
+  42/50  specific=8 category=8 merchant=9 decision=9 engageme=8
+   - Provides concrete numbers (₹2,499, 4‑week, 3 classes/week, ages 7‑12) and references the existing offer, showing verifiable details.
+   - Energetic, disciplined tone matches a gym/fitness studio and uses coaching language appropriate for a yoga studio.
+   - Correctly addresses Padma, mentions Zen Yoga Studio, Mylapore, and leverages their review strength and current offer.
+   - Directly responds to the kids yoga summer camp intent, offers a ready‑to‑edit plan and timing advice, aligning with the active planning trigger.
+   - Clear binary CTA (Reply YES) plus urgency cue about families filling early creates curiosity and low‑friction response.
+   - hint: Add a brief social‑proof metric to boost urgency.
+
+trg_017_kids_yoga_trial_followup_karthik
+  Hi Sumitra, Padma from Zen Yoga Studio, Mylapore here. Thank you for bringing Karthik to the kids yoga trial on 22 Apr. The next session is Sat 3 May, 8am, a Saturday morning like you prefer. Families often mention our instructor quality in reviews. Tell us before Sat 3 May so the instructor can plan for one more child. Shall we keep a place for Karthik? Reply YES, and nothing is charged for replying.
+[35m[LLM][0m Analyzing message...
+  36/50  specific=7 category=6 merchant=8 decision=8 engageme=7
+   - Provides verifiable dates and times, and mentions the trial date, but lacks quantitative details like pricing or retention stats.
+   - Energetic tone fits a gym, but the wording leans more toward a friendly reminder than disciplined coaching.
+   - Correctly uses Padma, Zen Yoga Studio, Mylapore, and the child's name, matching language preferences.
+   - Directly references the trigger payload (trial date and next session) making the ask timely and relevant.
+   - Clear binary CTA with no cost to reply creates low friction; could add mild urgency or social proof for stronger pull.
+   - hint: Add a concrete benefit or social proof line to boost urgency.
+
+trg_020_summer_demand_shift
+  Hi Ramesh, summer demand has shifted for pharmacies: ORS +40%, sunscreen +38%, antifungal +45%, while cold cough is −60%. This week's move for Apollo Health Plus Pharmacy: Move ORS + sunscreen to counter visibility; cold/cough to back shelf. Pair it with your Free Home Delivery > ₹499 so nearby homes in Malviya Nagar order instead of stepping out. Source: Multi-pharmacy aggregate Apr 2026. Every hot day with ORS at the back is a missed counter sale. I've drafted a shelf plan and a 2-line customer message — want to see it? Reply YES.
+[35m[LLM][0m Analyzing message...
+  41/50  specific=8 category=9 merchant=9 decision=8 engageme=7
+   - Provides concrete percentages, dates, and a source citation, but the shelf plan claim lacks verifiable detail.
+   - Uses a trustworthy, precise tone appropriate for a pharmacy and avoids prohibited language.
+   - References the merchant name, owner, locality, and active free delivery offer correctly.
+   - Directly ties the seasonal trigger data to actionable shelf moves, showing clear relevance.
+   - Clear binary CTA with curiosity about a drafted plan, but limited urgency or loss aversion.
+   - hint: Add a time‑bound incentive to boost reply urgency.
+
+unseen_03_calls_dip
+  Hi Neha, calls to Mirror Mirror Salon are down 32% this week against your usual 28. Your profile data shows views up 11% in the same week, so people are finding you but not calling — the listing itself needs the fix, not more ads. Clue from your own reviews in Rajouri Garden: people mention “phone unanswered”, so check that first. Do step 1 today and next week's numbers will show whether it worked. 3-step recovery plan ready hai — bhej doon? Reply YES.
+[35m[LLM][0m Analyzing message...
+  41/50  specific=9 category=8 merchant=9 decision=7 engageme=8
+   - Uses exact percentages (32% dip, 11% rise) and baseline numbers from the trigger payload, providing verifiable facts.
+   - Warm, practical tone with a touch of Hindi matches salon voice; avoids taboo language.
+   - Correctly references Neha, Mirror Mirror Salon, Rajouri Garden, and mixes English/Hindi as per language preference.
+   - Offers a clear next step and binary CTA, but the “step 1” is vague and could be more concrete.
+   - Loss aversion (calls down), curiosity about the 3‑step plan, and a low‑friction yes/no reply prompt.
+   - hint: Specify the first actionable step to boost reply confidence.
+
+unseen_07_competitor_gym
+  Hi Dev, FitNation opened 0.8 km away on 15 Apr with First Month @ ₹999. You have 7-Day Pass @ ₹299 live, so there's no need to react on price. What they can't copy yet: your reviews keep praising your trainer attention. People in Kothrud compare most while a place is new, so post this week. Isi strength par Google post ready hai — bhej doon? Reply YES.
+[35m[LLM][0m Analyzing message...
+  39/50  specific=8 category=8 merchant=9 decision=7 engageme=7
+   - Provides concrete numbers (distance 0.8 km, price ₹999, offer ₹299, dates) and cites the trigger payload accurately.
+   - Uses an energetic, disciplined tone appropriate for a gym and mixes English with Hindi, matching the voice and language preferences.
+   - Addresses the owner by name, references IronWorks' actual 7‑Day Pass and local reviews, and respects the locality and language.
+   - Connects the competitor opening to a specific action (posting reviews) but the recommendation is vague about the expected outcome.
+   - Clear binary CTA (Reply YES) creates low‑friction response, but loss‑aversion or social proof could be stronger.
+   - hint: Tie the CTA to a tangible benefit or deadline to boost urgency.
+
+ROUND {"scored": 10, "percent": 81.2, "dimensions": {"specificity": 8.3, "category_fit": 8.1, "merchant_fit": 8.7, "decision_quality": 8.0, "engagement_compulsion": 7.5}, "new_requests": 10, "cached": 0}
